@@ -1,0 +1,23 @@
+[package]
+name = "mudra"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "GPL-3.0-only"
+description = "Mudra — token and value primitives for AGNOS"
+repository = "https://github.com/MacCracken/mudra"
+keywords = ["token", "value", "asset", "agnos"]
+categories = ["data-structures"]
+
+[features]
+default = []
+full = []
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2.0"
+uuid = { version = "1.23", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+serde_json = "1.0"
